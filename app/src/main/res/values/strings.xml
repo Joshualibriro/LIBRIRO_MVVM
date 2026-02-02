@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LIBRIRO_MVVM</string>
+    <string name="food_image_description">Food Image</string>
+    <string name="btn_add">Add</string>
+</resources>
